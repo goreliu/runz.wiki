@@ -106,6 +106,8 @@ AutoRank=1
 
 RunZ 使用 tcmatch.dll 来搜索，支持拼音首字母搜索、模糊匹配，正则表达式等功能。如果使用 TotalCommander 的话，一般都会安装，在配置文件指定路径即可。也可以单独去 [官方网站](http://totalcmd.net/plugring/Google_like_QS.html) 下载，解压后将 tcmatch.dll 的路径填入 RunZ 配置文件对应部分即可。可以通过修改 tcmatch.ini，或用 tcmatch.exe 修改，来定制搜索功能。如果不使用 tcmatch.dll，RunZ 也能使用，但会使用功能孱弱的 InStr() 匹配。
 
+此外 RunZ 支持自动根据运行频率调整显示顺序，也可以通过快捷键手动调整。也支持记录历史命令。
+
 ## 自带一些十分方便的扩展
 
 有道在线词典和翻译：
@@ -176,5 +178,7 @@ return
 可以使用 AHK 强大的 API 完成各种自己想要的功能。
 
 ## 接受新需求
+
+可以查看 [更新历史](https://github.com/goreliu/runz/wiki/HISTORY) 是否有你感兴趣的功能。
 
 如果你有新需求，可以直接和我反馈，可以在 [Issues](https://github.com/goreliu/runz/issues) 页面添加，我会及时回复。
