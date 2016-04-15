@@ -9,7 +9,7 @@
 * [Executor](http://executor.dk)
 
 等等，不知名的更多，甚至使用系统自带的`Win + r`也能实现很多功能。想必总有一个可以满足自己的需求，那我为什么又写一个新的 RunZ 呢？
-bbbbbbbbbbbbbbb
+
 就我个人而言，对快速启动工具的最基本需求是：
 
 1. 体积小，资源占用低，最好可以不常驻运行。
@@ -133,7 +133,7 @@ RunZ 使用 tcmatch.dll 来搜索，支持拼音首字母搜索、模糊匹配�
 UserFunctions.ahk.help.txt 文件中有几个例子，直接将此文件复制为 UserFunctions.ahk 即可使用：
 
 ```
-﻿; 复制此文件为 UserFunctions.ahk 即可使用
+﻿﻿; 复制此文件为 UserFunctions.ahk 即可使用
 
 global Arg
 
@@ -143,6 +143,7 @@ UserFunctions:
     @("UserTest2", "用户测试（ut2）")
     @("UserTest3", "用户测试（ut3）")
     @("UserTest4", "用户测试（ut4）")
+    @("UserTest5", "用户测试（ut5）")
 return
 
 UserTest1:
@@ -164,4 +165,10 @@ UserTest4:
     ; 调用参数，输入的内容空格之后为参数，可根据自己的喜欢分割
     MsgBox, % Arg
 return
+
+UserTest5:
+    ; 显示 url 内容
+    DisplayResult(UrlDownloadToString(Arg))
+return
+
 ```
