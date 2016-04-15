@@ -114,5 +114,10 @@ RunZ 使用 tcmatch.dll 来搜索，支持拼音首字母搜索、模糊匹配�
 
 ![词典2](https://cloud.githubusercontent.com/assets/169704/14549786/c3d35a88-02f5-11e6-8fd8-831738e7fef6.PNG)
 
+功能强大的计算器（简单的四则计算自然也没问题）：
+
+![计算器](https://cloud.githubusercontent.com/assets/169704/14549896/94d89a3a-02f6-11e6-9ad4-340ef6d4cb1f.png)
+
+
 
 虽然 RunZ 内置了一些功能，如词典、用各种搜索引擎搜索、计算
