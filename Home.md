@@ -48,4 +48,8 @@ RunZ 是用 AHK 所写，包含 AHK 解释器也只有 1.2M，不包含解释器
 
 1. 界面简单。和很多酷炫的快速启动工具相比，RunZ 的界面简单到有点寒酸，只有两个编辑框，一个用来输入，一个用来输出。
 
-![主界面](Images/main1.png)
+![主界面](https://cloud.githubusercontent.com/assets/169704/14549167/15cf5388-02f0-11e6-836e-1b14c3af3528.png)
+
+或者可以在配置文件在开启一个底部编辑框，显示当前命令：
+
+![主界面](https://cloud.githubusercontent.com/assets/169704/14549170/1d2e8c48-02f0-11e6-8e6f-99ffc3a93ea1.png)
