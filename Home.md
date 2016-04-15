@@ -9,7 +9,7 @@
 * [Executor](http://executor.dk)
 
 等等，不知名的更多，甚至使用系统自带的`Win + r`也能实现很多功能。想必总有一个可以满足自己的需求，那我为什么又写一个新的 RunZ 呢？
-
+bbbbbbbbbbbbbbb
 就我个人而言，对快速启动工具的最基本需求是：
 
 1. 体积小，资源占用低，最好可以不常驻运行。
@@ -112,7 +112,7 @@ RunZ 使用 tcmatch.dll 来搜索，支持拼音首字母搜索、模糊匹配�
 
 ![词典1](https://cloud.githubusercontent.com/assets/169704/14549774/9c1a544c-02f5-11e6-9bdc-2e72cdc4415e.png)
 
-![词典2](https://cloud.githubusercontent.com/assets/169704/14549786/c3d35a88-02f5-11e6-8fd8-831738e7fef6.png)
+![词典2](https://cloud.githubusercontent.com/assets/169704/14549786/c3d35a88-02f5-11e6-8fd8-831738e7fef6.PNG)
 
 
 虽然 RunZ 内置了一些功能，如词典、用各种搜索引擎搜索、计算
