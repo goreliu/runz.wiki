@@ -46,7 +46,9 @@ RunZ 是用 AHK 所写，包含 AHK 解释器也只有 1.2M，不包含解释器
 
 在功能上，RunZ 也有一些与众不同的特点：
 
-1. 界面简单。和很多酷炫的快速启动工具相比，RunZ 的界面简单到有点寒酸，只有两个编辑框，一个用来输入，一个用来输出（如果不想要滚动条，也可以在配置文件中关闭）。
+### 界面简单
+
+和很多酷炫的快速启动工具相比，RunZ 的界面简单到有点寒酸，只有两个编辑框，一个用来输入，一个用来输出（如果不想要滚动条，也可以在配置文件中关闭）。
 
 ![主界面1](https://cloud.githubusercontent.com/assets/169704/14549167/15cf5388-02f0-11e6-836e-1b14c3af3528.png)
 
@@ -99,3 +101,9 @@ AutoRank=1
 ```
 
 完整配置请参考`RunZ.ini.help.txt`，如果目录中无`RunZ.ini`，RunZ 会自动将此文件复制为`RunZ.ini`。
+
+## 搜索功能强大
+
+RunZ 使用 tcmatch.dll 来搜索，支持拼音首字母搜索、模糊匹配，正则表达式等功能。如果使用 TotalCommander 的话，一般都会安装，在配置文件指定路径即可。也可以单独去 [官方网站](http://totalcmd.net/plugring/Google_like_QS.html) 下载，解压后将 tcmatch.dll 的路径填入 RunZ 配置文件对应部分即可。可以通过修改 tcmatch.ini，或用 tcmatch.exe 修改，来定制搜索功能。如果不使用 tcmatch.dll，RunZ 也能使用，但会使用功能孱弱的 InStr() 匹配。
+
+## 
