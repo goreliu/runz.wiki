@@ -126,7 +126,42 @@ RunZ 使用 tcmatch.dll 来搜索，支持拼音首字母搜索、模糊匹配�
 
 ![更多内置功能](https://cloud.githubusercontent.com/assets/169704/14549962/39b5f1a6-02f7-11e6-8cac-097bc3b004f2.png)
 
+## 可以很容易地扩展
 
+内置功能只是我根据喜欢添加的，别人未必用的到。但如果想为 RunZ 新增功能，也是非常方便的。
 
+UserFunctions.ahk.help.txt 文件中有几个例子，直接将此文件复制为 UserFunctions.ahk 即可使用：
 
-虽然 RunZ 内置了一些功能，如词典、用各种搜索引擎搜索、计算
+```
+﻿; 复制此文件为 UserFunctions.ahk 即可使用
+
+global Arg
+
+UserFunctions:
+    ; 第一个参数为标签名，第二个为搜索项（内容随意）
+    @("UserTest1", "用户测试（ut1）")
+    @("UserTest2", "用户测试（ut2）")
+    @("UserTest3", "用户测试（ut3）")
+    @("UserTest4", "用户测试（ut4）")
+return
+
+UserTest1:
+    ; 在指定目录启动软件
+    Run, notepad, c:
+return
+
+UserTest2:
+    ; 在列表框显示指定内容
+    DisplayResult(clipboard)
+return
+
+UserTest3:
+    ; 在 cmd.exe 里运行命令
+    RunWithCmd("ipconfig")
+return
+
+UserTest4:
+    ; 调用参数，输入的内容空格之后为参数，可根据自己的喜欢分割
+    MsgBox, % Arg
+return
+```
