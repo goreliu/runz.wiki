@@ -20,9 +20,9 @@
 
 比如第一点。因为它名字就占了“快速”两字，自然唯快不破。如果自身启动不能做到快速，并且常驻运行后占用几十兆甚至更多内存，我是无法接受的。所以 Wox 等工具虽然功能上很强大，但我还是直接忽略掉了。
 
-再如第二点。人无完人，软件自然也无完软件，包含 Bug 毫不稀奇。但如果软件已经没人维护了，即使包含了一个小 Bug，就很让人头疼了，更不用说有满足新需求了。Launchy、ALTRun 和 Executor 最近更新时间都是几年前，而且几乎肯定不会再升级了，这是很难让人放心使用的。
+再如第二点。人无完人，软件自然也无完软件，包含 Bug 毫不稀奇。但如果软件已经没人维护了，即使包含了一个小 Bug，就很让人头疼了，更不用说提新需求了。Launchy、ALTRun 和 Executor 最近更新时间都是几年前，而且几乎肯定不会再升级了，这是很难让人放心使用的。
 
-至于第三点。如果一个软件不支持插件扩展，即使自身功能很多，也是“死”的，只能实现作者考虑到的功能，考虑不到的自然无从谈起。Launchy 支持插件扩展，但需要复杂的开发环境。ALTRun 和 Executor 不支持扩展。ALMRun 支持 Lua 扩展。
+至于第三点。如果一个软件不支持插件扩展，即使自身功能很多，也是“死”的，只能实现作者考虑到的功能，考虑不到的自然无从谈起。Launchy 支持插件扩展，但需要复杂的开发环境。ALTRun 和 Executor 不支持扩展，只能通过配置外置命令勉强应付。ALMRun 支持 Lua 扩展。
 
 所以总体上 ALMRun 是最能满足我的需求的，我也用了一段时间。但让我放弃的原因是，编译 ALMRun 需要安装体积庞大的 Visual Studio，而且 ALMRun 是用 7000 多行 C++ 代码实现的，维护成本很高。使用 Lua 语言写扩展的主要问题在于 API 稀少，如果要调用 Windows API 则十分麻烦，写起扩展来捉襟见肘。综合考虑后，我写下了这个 RunZ。
 
@@ -42,10 +42,143 @@ RunZ 是用 AHK 所写，包含 AHK 解释器也只有 1.2M，不包含解释器
 
 1. 开发环境简单。只需要一个 1M 多的解释器和一个顺手的编辑器，就可以开发了。
 2. API 丰富。AHK 提供了很多桌面软件需要用到的 API，而且调用 Windows API 非常方便，这是 Python、Ruby、JavaScript、Perl、Virtual Basic Script 等脚本语言所无法比拟的。
-3. AHK 对热键有专门这支持，写起来非常容易，而在其他语言基本上都有费劲周折。
+3. AHK 对热键有专门支持，写起来非常容易，而在其他语言基本上都要费劲周折。
 
 在功能上，RunZ 也有一些与众不同的特点：
 
-1. 界面简单。和很多酷炫的快速启动工具相比，RunZ 的界面简单到有点寒酸，只有两个编辑框，一个用来输入，一个用来输出。
+### 界面简单
 
-![主界面](Images/main1.png)
+和很多酷炫的快速启动工具相比，RunZ 的界面简单到有点寒酸，只有两个编辑框，一个用来输入，一个用来输出（如果不想要滚动条，也可以在配置文件中关闭）。
+
+![主界面1](https://cloud.githubusercontent.com/assets/169704/14549167/15cf5388-02f0-11e6-836e-1b14c3af3528.png)
+
+或者可以在配置文件在开启一个底部编辑框，显示当前命令：
+
+![主界面2](https://cloud.githubusercontent.com/assets/169704/14549170/1d2e8c48-02f0-11e6-8e6f-99ffc3a93ea1.png)
+
+操作起来也很简单，按`F1`或输入`help 回车`就可显示帮助：
+
+![帮助界面](https://cloud.githubusercontent.com/assets/169704/14549454/9c031a82-02f2-11e6-88b5-947be5cb4f72.png)
+
+因为是使用编辑框展示信息，不支持鼠标右键操作，所有操作都使用按键。
+
+也没有配置界面，可以直接修改配置文件，其中用详细的注释，配置示例：
+
+```
+[Config]
+RunIfOnlyOne=0
+; 如果结果中只有一个则直接运行，注意避免搜到关机、重启等操作
+SearchFileDir=A_ProgramsCommon | A_StartMenu | c:\mine\app\0link
+; 搜索的目录，可以使用 全路径 或 ahk 以 A_ 开头的变量，必须以 " | " 分隔
+SearchFileType=*.lnk | *.exe
+; 搜索的文件类型，必须以 " | " 分隔
+SearchFileExclude=卸载
+; 排除的文件，正则表达式
+SearchFullPath=0
+; 搜索完整路径，否则只搜文件名
+TCMatchPath=c:\mine\app\totalcmd\tcmatch.dll
+; tcmatch.dll 地址，如果没有则使用 InStr 匹配
+SaveInputText=0
+; 退出时保存编辑框内容
+RunOnce=0
+; 运行一次命令就退出，对展示信息的命令无效
+TCPath=c:\mine\app\totalcmd\totalcmd.exe
+; TotalCommander 路径，如果为空则使用资源管理器打开
+RunInBackground=0
+; 在后台运行
+LoadControlPanelFunctions=1
+; 加载控制面板中的功能
+ExitIfInactivate=0
+; 窗口失去焦点后程序退出，启用后窗口置顶显示功能失效
+WindowAlwaysOnTop=0
+; 窗口置顶显示
+SaveHistory=1
+; 记录历史
+HistorySize=26
+; 记录历史的数量
+AutoRank=1
+; 自动根据使用频率调节顺序，因为效率问题，结果不能实时体现，重启或 ctrl + r 后更新
+```
+
+完整配置请参考`RunZ.ini.help.txt`，如果目录中无`RunZ.ini`，RunZ 会自动将此文件复制为`RunZ.ini`。
+
+## 搜索功能强大
+
+RunZ 使用 tcmatch.dll 来搜索，支持拼音首字母搜索、模糊匹配，正则表达式等功能。如果使用 TotalCommander 的话，一般都会安装，在配置文件指定路径即可。也可以单独去 [官方网站](http://totalcmd.net/plugring/Google_like_QS.html) 下载，解压后将 tcmatch.dll 的路径填入 RunZ 配置文件对应部分即可。可以通过修改 tcmatch.ini，或用 tcmatch.exe 修改，来定制搜索功能。如果不使用 tcmatch.dll，RunZ 也能使用，但会使用功能孱弱的 InStr() 匹配。
+
+此外 RunZ 支持自动根据运行频率调整显示顺序，也可以通过快捷键手动调整。也支持记录历史命令。
+
+## 自带一些十分方便的扩展
+
+有道在线词典和翻译：
+
+![词典1](https://cloud.githubusercontent.com/assets/169704/14549774/9c1a544c-02f5-11e6-9bdc-2e72cdc4415e.png)
+
+![词典2](https://cloud.githubusercontent.com/assets/169704/14549786/c3d35a88-02f5-11e6-8fd8-831738e7fef6.PNG)
+
+功能强大的计算器（简单的四则计算自然也没问题）：
+
+![计算器](https://cloud.githubusercontent.com/assets/169704/14549896/94d89a3a-02f6-11e6-9ad4-340ef6d4cb1f.png)
+
+控制面板相关功能：
+
+![控制面板](https://cloud.githubusercontent.com/assets/169704/14549983/7263b466-02f7-11e6-8ed4-630c0487c058.png)
+
+更多其他内置功能：
+
+![更多内置功能](https://cloud.githubusercontent.com/assets/169704/14549962/39b5f1a6-02f7-11e6-8cac-097bc3b004f2.png)
+
+## 可以很容易地扩展
+
+内置功能只是我根据喜欢添加的，别人未必用的到。但如果想为 RunZ 新增功能，也是非常方便的。
+
+UserFunctions.ahk.help.txt 文件中有几个例子，直接将此文件复制为 UserFunctions.ahk 即可使用：
+
+```
+﻿﻿; 复制此文件为 UserFunctions.ahk 即可使用
+
+global Arg
+
+UserFunctions:
+    ; 第一个参数为标签名，第二个为搜索项（内容随意）
+    @("UserTest1", "用户测试（ut1）")
+    @("UserTest2", "用户测试（ut2）")
+    @("UserTest3", "用户测试（ut3）")
+    @("UserTest4", "用户测试（ut4）")
+    @("UserTest5", "用户测试（ut5）")
+return
+
+UserTest1:
+    ; 在指定目录启动软件
+    Run, notepad, c:
+return
+
+UserTest2:
+    ; 在列表框显示指定内容
+    DisplayResult(clipboard)
+return
+
+UserTest3:
+    ; 在 cmd.exe 里运行命令
+    RunWithCmd("ipconfig")
+return
+
+UserTest4:
+    ; 调用参数，输入的内容空格之后为参数，可根据自己的喜欢分割
+    MsgBox, % Arg
+return
+
+UserTest5:
+    ; 显示 url 内容
+    DisplayResult(UrlDownloadToString(Arg))
+return
+
+```
+
+可以使用 AHK 强大的 API 完成各种自己想要的功能。
+
+## 接受新需求
+
+可以查看 [更新历史](https://github.com/goreliu/runz/wiki/HISTORY) 中是否有你感兴趣的功能。
+
+如果你有新需求，可以直接和我反馈，可以在 [Issues](https://github.com/goreliu/runz/issues) 页面添加，我会及时回复。
