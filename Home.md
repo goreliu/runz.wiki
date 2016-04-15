@@ -118,6 +118,10 @@ RunZ 使用 tcmatch.dll 来搜索，支持拼音首字母搜索、模糊匹配�
 
 ![计算器](https://cloud.githubusercontent.com/assets/169704/14549896/94d89a3a-02f6-11e6-9ad4-340ef6d4cb1f.png)
 
+控制面板相关功能：
+
+![控制面板](https://cloud.githubusercontent.com/assets/169704/14549983/7263b466-02f7-11e6-8ed4-630c0487c058.png)
+
 更多其他内置功能：
 
 ![更多内置功能](https://cloud.githubusercontent.com/assets/169704/14549962/39b5f1a6-02f7-11e6-8cac-097bc3b004f2.png)
