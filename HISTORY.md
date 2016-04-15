@@ -27,3 +27,4 @@ RunZ 1.0.0 (2016-0?-??)
 - 新增窗口置顶显示功能。
 - 添加清空回收站功能。
 - 添加使用 Google、Bing、Taobao、JD 搜索的功能。
+- 将配置文件分拆成 RunZ.ini 和 RunZ.auto.ini，前者不会自动写入。如果需要保留老版配置需要手动将 RunZ.ini 中 [Auto] 之后的全部内容放入 RunZ.auto.ini
