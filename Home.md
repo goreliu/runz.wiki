@@ -110,7 +110,7 @@ RunZ 使用 tcmatch.dll 来搜索，支持拼音首字母搜索、模糊匹配�
 
 有道在线词典和翻译：
 
-[词典1](https://cloud.githubusercontent.com/assets/169704/14549774/9c1a544c-02f5-11e6-9bdc-2e72cdc4415e.png)
-[词典2](https://cloud.githubusercontent.com/assets/169704/14549786/c3d35a88-02f5-11e6-8fd8-831738e7fef6.png)
+![词典1](https://cloud.githubusercontent.com/assets/169704/14549774/9c1a544c-02f5-11e6-9bdc-2e72cdc4415e.png)
+![词典2](https://cloud.githubusercontent.com/assets/169704/14549786/c3d35a88-02f5-11e6-8fd8-831738e7fef6.png)
 
 虽然 RunZ 内置了一些功能，如词典、用各种搜索引擎搜索、计算
