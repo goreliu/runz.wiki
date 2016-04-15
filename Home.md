@@ -106,4 +106,11 @@ AutoRank=1
 
 RunZ 使用 tcmatch.dll 来搜索，支持拼音首字母搜索、模糊匹配，正则表达式等功能。如果使用 TotalCommander 的话，一般都会安装，在配置文件指定路径即可。也可以单独去 [官方网站](http://totalcmd.net/plugring/Google_like_QS.html) 下载，解压后将 tcmatch.dll 的路径填入 RunZ 配置文件对应部分即可。可以通过修改 tcmatch.ini，或用 tcmatch.exe 修改，来定制搜索功能。如果不使用 tcmatch.dll，RunZ 也能使用，但会使用功能孱弱的 InStr() 匹配。
 
-## 
+## 自带一些十分方便的扩展
+
+有道在线词典和翻译：
+
+[词典1](https://cloud.githubusercontent.com/assets/169704/14549774/9c1a544c-02f5-11e6-9bdc-2e72cdc4415e.png)
+[词典2](https://cloud.githubusercontent.com/assets/169704/14549786/c3d35a88-02f5-11e6-8fd8-831738e7fef6.png)
+
+虽然 RunZ 内置了一些功能，如词典、用各种搜索引擎搜索、计算
