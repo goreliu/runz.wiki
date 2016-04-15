@@ -58,3 +58,44 @@ RunZ 是用 AHK 所写，包含 AHK 解释器也只有 1.2M，不包含解释器
 
 ![帮助界面](https://cloud.githubusercontent.com/assets/169704/14549454/9c031a82-02f2-11e6-88b5-947be5cb4f72.png)
 
+因为是使用编辑框展示信息，不支持鼠标右键操作，所有操作都使用按键。
+
+也没有配置界面，可以直接修改配置文件，其中用详细的注释，配置示例：
+
+```
+[Config]
+RunIfOnlyOne=0
+; 如果结果中只有一个则直接运行，注意避免搜到关机、重启等操作
+SearchFileDir=A_ProgramsCommon | A_StartMenu | c:\mine\app\0link
+; 搜索的目录，可以使用 全路径 或 ahk 以 A_ 开头的变量，必须以 " | " 分隔
+SearchFileType=*.lnk | *.exe
+; 搜索的文件类型，必须以 " | " 分隔
+SearchFileExclude=卸载
+; 排除的文件，正则表达式
+SearchFullPath=0
+; 搜索完整路径，否则只搜文件名
+TCMatchPath=c:\mine\app\totalcmd\tcmatch.dll
+; tcmatch.dll 地址，如果没有则使用 InStr 匹配
+SaveInputText=0
+; 退出时保存编辑框内容
+RunOnce=0
+; 运行一次命令就退出，对展示信息的命令无效
+TCPath=c:\mine\app\totalcmd\totalcmd.exe
+; TotalCommander 路径，如果为空则使用资源管理器打开
+RunInBackground=0
+; 在后台运行
+LoadControlPanelFunctions=1
+; 加载控制面板中的功能
+ExitIfInactivate=0
+; 窗口失去焦点后程序退出，启用后窗口置顶显示功能失效
+WindowAlwaysOnTop=0
+; 窗口置顶显示
+SaveHistory=1
+; 记录历史
+HistorySize=26
+; 记录历史的数量
+AutoRank=1
+; 自动根据使用频率调节顺序，因为效率问题，结果不能实时体现，重启或 ctrl + r 后更新
+```
+
+完整配置请参考`RunZ.ini.help.txt`，如果目录中无`RunZ.ini`，RunZ 会自动将此文件复制为`RunZ.ini`。
