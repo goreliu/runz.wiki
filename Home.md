@@ -172,3 +172,9 @@ UserTest5:
 return
 
 ```
+
+可以使用 AHK 强大的 API 完成各种自己想要的功能。
+
+## 接受新需求
+
+如果你有新需求，也可以直接和我反馈，可以在 [Issues](https://github.com/goreliu/runz/issues) 页面添加，我会及时回复。
