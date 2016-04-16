@@ -237,6 +237,10 @@ RunZ 的配置文件很灵活，支持丰富的选项，比如是否显示托盘
 
 ![计算器](https://cloud.githubusercontent.com/assets/169704/14579186/6cabede6-03d2-11e6-82b6-c133246c8791.png)
 
+生成二维码，单击二维码可以保存到文件：
+
+![生成二维码](https://cloud.githubusercontent.com/assets/169704/14580015/28fe8214-03f2-11e6-8d6d-bee6a43f40bf.png)
+
 控制面板相关功能：
 
 ![控制面板](https://cloud.githubusercontent.com/assets/169704/14579147/68497c88-03d1-11e6-8160-4d6dfea3a988.png)
