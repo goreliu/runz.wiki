@@ -56,7 +56,9 @@ RunZ 是用 AHK 所写，包含 AHK 解释器也只有 1.4M，核心代码只有
 
 ![主界面2](https://cloud.githubusercontent.com/assets/169704/14578889/8c8782c8-03c9-11e6-8161-11a5b8e4f198.png)
 
-操作起来也很简单，按`F1`就可显示帮助：
+操作起来也很简单，回车 执行当前命令，上下方向键或`Ctrl + j`和`Ctrl + k`可以移动当前对应命令，`Alt + 序号`可以直接执行对应命令。
+
+按`F1`可显示更多帮助，按`Shift + F1`可以打开置顶的帮助提示。
 
 ![帮助界面](https://cloud.githubusercontent.com/assets/169704/14578896/e05c374a-03c9-11e6-937b-b0f967e33f2d.png)
 
@@ -154,11 +156,11 @@ HideTitle=1
 !space=ActivateWindow
 ```
 
-完整配置请参考`RunZ.ini.help.txt`，如果目录中无`RunZ.ini`，RunZ 会自动将此文件复制为`RunZ.ini`。
+完整配置请参考`Conf\RunZ.ini.help.txt`，如果`Conf`目录中无`RunZ.ini`，RunZ 会自动将此文件复制为`RunZ.ini`。
 
 ## 搜索功能强大
 
-RunZ 使用 [tcmatch.dll](http://totalcmd.net/plugring/Google_like_QS.html) 来搜索，支持拼音首字母搜索、模糊匹配、正则表达式等功能。发布包自带 tcmatch.dll，使用 TotalCommander 的用户也可以在配置里将 tcmatch.dll 路径路径指向 TotalCommander 所在目录，以便共用 tcmatch.ini。
+RunZ 使用 [tcmatch.dll](http://totalcmd.net/plugring/Google_like_QS.html) 来搜索，支持拼音首字母搜索、模糊匹配、正则表达式等功能。发布包自带 tcmatch.dll，使用 TotalCommander 的用户也可以在配置里将 tcmatch.dll 路径指向 TotalCommander 所在目录，以便共用 tcmatch.ini。
 
 很多人使用 tcmatch.dll 的原因是拼音搜索，但 tcmatch.dll 的功能不仅与此，这里简单普及一下，来看 tcmatch.ini，常用选项已添加注释：
 
@@ -203,27 +205,41 @@ chars1=》|>
 chars2=？|?
 ```
 
-tcmatch.dll 的功能，比现有的多少快速启动工具的搜索功能都要强大和灵活。
+更多功能等待大家探索，另外 tcmatch.dll 自带 tcmatch.exe，可用于在图形界面修改 tcmatch.ini，因为体积所限没有集成在内，需要的用户可自行去 [官网](http://totalcmd.net/plugring/Google_like_QS.html) 下载。tcmatch.dll 的搜索功能，比几乎所有现有快速启动工具的搜索功要强大和灵活。
 
-## test
+## 排序功能灵活方便
 
-此外 RunZ 支持自动根据运行频率调整显示顺序，也可以通过快捷键手动调整。也支持记录历史命令。
+除了按字词搜索，另一个非常常用的功能是排序，当搜索结果出现多条时，显示的顺序就非常关键了。
+
+RunZ 支持自动按执行频率调整权重，也支持手动按快捷键调整（`ctrl + n`权重加一，`ctrl + p`权重减一）。
+
+除了权重，有时我们需要查看或执行某一条历史命令，可以按`ctrl + h`查看历史。
+
+此外也可以直接修改配置文件`Conf\RunZ.auto.ini`来调整命令的权重和历史记录，但注意要在 RunZ 关闭时调整，以免被覆盖。
+
+## 热键功能
+
+从前边贴出的配置文件可以看出，RunZ 可以灵活为各种功能配置全局热键。RunZ 自身的所有功能热键也可以在配置文件调整。写扩展时也可以通过参数绑定热键。
+
+## 灵活的配置
+
+RunZ 的配置文件很灵活，支持丰富的选项，比如是否显示托盘图标，是否运行一次命令就退出，是否失去焦点就退出，是否搜索结果只有一条时自动运行，是否运行在后台等等。之后我也会不断添加其他有用的选项。
 
 ## 自带一些十分方便的扩展
 
 有道在线词典和翻译：
 
-![词典1](https://cloud.githubusercontent.com/assets/169704/14549774/9c1a544c-02f5-11e6-9bdc-2e72cdc4415e.png)
+![词典1](https://cloud.githubusercontent.com/assets/169704/14579055/bda66d1a-03ce-11e6-8458-e441b221abef.png)
 
-![词典2](https://cloud.githubusercontent.com/assets/169704/14549786/c3d35a88-02f5-11e6-8fd8-831738e7fef6.PNG)
+![词典2]()
 
-功能强大的计算器（简单的四则计算自然也没问题）：
+功能强大的计算器，不只支持简单的四则计算：
 
-![计算器](https://cloud.githubusercontent.com/assets/169704/14549896/94d89a3a-02f6-11e6-9ad4-340ef6d4cb1f.png)
+![计算器]()
 
 控制面板相关功能：
 
-![控制面板](https://cloud.githubusercontent.com/assets/169704/14549983/7263b466-02f7-11e6-8ed4-630c0487c058.png)
+![控制面板]()
 
 更多其他内置功能：
 
@@ -231,18 +247,21 @@ tcmatch.dll 的功能，比现有的多少快速启动工具的搜索功能都�
 
 ## 可以很容易地扩展
 
-内置功能只是我根据喜欢添加的，别人未必用的到。但如果想为 RunZ 新增功能，也是非常方便的。
+内置功能只是我根据喜好添加的，别人未必用的到。但如果想为 RunZ 新增功能，也是非常方便的。
 
-UserFunctions.ahk.help.txt 文件中有几个例子，直接将此文件复制为 UserFunctions.ahk 即可使用：
+`Conf\UserFunctions.ahk.help.txt`文件中有几个例子，直接将此文件复制为`UserFunctions.ahk`即可使用：
 
 ```
-﻿﻿; 复制此文件为 UserFunctions.ahk 即可使用
+﻿; 复制此文件为 UserFunctions.ahk 即可使用
 
 global Arg
 
 UserFunctions:
-    ; 第一个参数为标签名，第二个为搜索项（内容随意）
-    @("UserTest1", "用户测试（ut1）")
+    ; 第一个参数为标签名
+    ; 第二个为搜索项（内容随意）
+    ; 第三个参数为 true 时，当搜索无结果也会显示，默认为 false
+    ; 第四个参数为绑定的全局热键，默认无
+    @("UserTest1", "用户测试（ut1）", false, "#p")
     @("UserTest2", "用户测试（ut2）")
     @("UserTest3", "用户测试（ut3）")
     @("UserTest4", "用户测试（ut4）")
@@ -255,25 +274,24 @@ UserTest1:
 return
 
 UserTest2:
-    ; 在列表框显示指定内容
+    ; DisplayResult(text) 内置函数用来在列表框展示文本
     DisplayResult(clipboard)
 return
 
 UserTest3:
-    ; 在 cmd.exe 里运行命令
+    ; RunWithCmd(cmd) 函数用来在 cmd.exe 里运行命令并暂停
     RunWithCmd("ipconfig")
 return
 
 UserTest4:
-    ; 调用参数，输入的内容空格之后为参数，可根据自己的喜欢分割
+    ; Arg 是用户在编辑框输入的参数，输入的内容空格之后为参数，可根据自己的喜好分割
     MsgBox, % Arg
 return
 
 UserTest5:
-    ; 显示 url 内容
+    ; UrlDownloadToString(url) 内置函数用来下载文件内容到字符串
     DisplayResult(UrlDownloadToString(Arg))
 return
-
 ```
 
 可以使用 AHK 强大的 API 完成各种自己想要的功能。
