@@ -50,25 +50,23 @@ RunZ 是用 AHK 所写，包含 AHK 解释器也只有 1.4M，核心代码只有
 
 和很多酷炫的快速启动工具相比，RunZ 的界面简单到有点寒酸，只有三个文本框，第一个一个用来输入，第二个用来展示功能列表，第三个用来展示当前功能详情。
 
-![主界面1]()
+![主界面1](https://cloud.githubusercontent.com/assets/169704/14578886/726f15cc-03c9-11e6-8e1d-33fdf2b039eb.png)
 
 如果感觉底部的文本框也多余，可以在配置文件中去掉：
 
-![主界面2]()
+![主界面2](https://cloud.githubusercontent.com/assets/169704/14578889/8c8782c8-03c9-11e6-8161-11a5b8e4f198.png)
 
-操作起来也很简单，按`F1`或输入`help 回车`就可显示帮助：
+操作起来也很简单，按`F1`就可显示帮助：
 
-![帮助界面](https://cloud.githubusercontent.com/assets/169704/14549454/9c031a82-02f2-11e6-88b5-947be5cb4f72.png)
+![帮助界面](https://cloud.githubusercontent.com/assets/169704/14578896/e05c374a-03c9-11e6-937b-b0f967e33f2d.png)
 
-因为是使用编辑框展示信息，不支持鼠标右键操作，所有操作都使用按键。
-
-也没有配置界面，可以直接修改配置文件，其中用详细的注释，配置示例：
+不支持鼠标右键操作，所有操作都使用按键。也没有配置界面，可以按`F2`直接修改配置文件，其中用详细的注释，配置示例：
 
 ```
-[Config]
+﻿[Config]
 RunIfOnlyOne=0
 ; 如果结果中只有一个则直接运行，注意避免搜到关机、重启等操作
-SearchFileDir=A_ProgramsCommon | A_StartMenu | c:\mine\app\0link
+SearchFileDir=A_ProgramsCommon | A_StartMenu
 ; 搜索的目录，可以使用 全路径 或 ahk 以 A_ 开头的变量，必须以 " | " 分隔
 SearchFileType=*.lnk | *.exe
 ; 搜索的文件类型，必须以 " | " 分隔
@@ -76,20 +74,20 @@ SearchFileExclude=卸载
 ; 排除的文件，正则表达式
 SearchFullPath=0
 ; 搜索完整路径，否则只搜文件名
-TCMatchPath=c:\mine\app\totalcmd\tcmatch.dll
+TCMatchPath=Lib\TCMatch\tcmatch.dll
 ; tcmatch.dll 地址，如果没有则使用 InStr 匹配
 SaveInputText=0
 ; 退出时保存编辑框内容
 RunOnce=0
 ; 运行一次命令就退出，对展示信息的命令无效
-TCPath=c:\mine\app\totalcmd\totalcmd.exe
+TCPath=c:\totalcmd\totalcmd.exe
 ; TotalCommander 路径，如果为空则使用资源管理器打开
-RunInBackground=0
+RunInBackground=1
 ; 在后台运行
 LoadControlPanelFunctions=1
 ; 加载控制面板中的功能
 ExitIfInactivate=0
-; 窗口失去焦点后程序退出，启用后窗口置顶显示功能失效
+; 窗口失去焦点后窗口关闭，启用后窗口置顶显示功能失效
 WindowAlwaysOnTop=0
 ; 窗口置顶显示
 SaveHistory=1
@@ -98,6 +96,62 @@ HistorySize=26
 ; 记录历史的数量
 AutoRank=1
 ; 自动根据使用频率调节顺序，因为效率问题，结果不能实时体现，重启或 ctrl + r 后更新
+
+
+; 图形界面相关参数
+[Gui]
+ShowTrayIcon=1
+FontName=宋体
+FontSize=12
+WidgetWidth=600
+EditHeight=25
+DisplayAreaHeight=250
+HideDisplayAreaVScroll=0
+; 不显示纵向滚动条
+ShowCurrentCommand=1
+; 在下方显示当前命令
+FirstChar=a
+; 列表第一行的首字母或数字
+DisplayRows=15
+; 在列表中显示的行数
+DisplayCols=68
+; 在列表中显示的文字列数（多出的会被截断），注意包含中文的情况
+HideTitle=1
+; 隐藏标题栏
+
+
+; 这里的 command 优先显示，请在下边的 [Command] 后边添加
+;
+; 文件类型（直接使用 AHK 的 Run() 运行）：
+; file | 文件路径 | 注释
+; 如：
+; file | notepad | 记事本
+; 注释里可以包含要搜索的字符串，也可以没有：
+; file | c:\mine\mine.exe
+; 文件路径也可以是网址：
+; file | www.baidu.com | 百度 bd
+; 如果需要在指定目录运行软件，该配置不支持，请直接在 UserFunctions.ahk 添加
+;
+; cmd 类型，在 cmd.exe 运行命令，运行后会自动暂停：
+; 如：
+; cmd | ipconfig | 查看 IP 地址
+[Command]
+
+; 映射 RunZ 自身使用的按键：
+; key=label
+; 等同于
+; Hotkey, key, label
+; 如（可使用 Test 测试）：
+; f1=Test
+; 具体功能请直接在代码里搜 Hotkey 对应的标签
+; key=Default 可取消代码中的按键映射
+; 注意优先级比默认的 Alt + 字母数字 系列按键高，如无特殊原因不要修改 Alt 的映射
+[Hotkey]
+
+; 语法和 [Hotkey] 一样，但作用范围是全局的
+[GlobalHotkey]
+#j=ActivateWindow
+!space=ActivateWindow
 ```
 
 完整配置请参考`RunZ.ini.help.txt`，如果目录中无`RunZ.ini`，RunZ 会自动将此文件复制为`RunZ.ini`。
