@@ -235,7 +235,7 @@ RunZ 的配置文件很灵活，支持丰富的选项，比如是否显示托盘
 
 功能强大的计算器，不只支持简单的四则计算：
 
-![计算器]()
+![计算器](https://cloud.githubusercontent.com/assets/169704/14579186/6cabede6-03d2-11e6-82b6-c133246c8791.png)
 
 控制面板相关功能：
 
@@ -243,7 +243,7 @@ RunZ 的配置文件很灵活，支持丰富的选项，比如是否显示托盘
 
 更多其他内置功能：
 
-![更多内置功能](https://cloud.githubusercontent.com/assets/169704/14579149/6d1e8906-03d1-11e6-8adb-54fe3b48b39f.png)
+![更多内置功能](https://cloud.githubusercontent.com/assets/169704/14579179/27e9f784-03d2-11e6-99a6-99d91161c69d.png)
 
 ## 可以很容易地扩展
 
