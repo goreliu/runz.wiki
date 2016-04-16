@@ -239,7 +239,7 @@ RunZ 的配置文件很灵活，支持丰富的选项，比如是否显示托盘
 
 生成二维码，单击二维码可以保存到文件：
 
-![生成二维码](https://cloud.githubusercontent.com/assets/169704/14579991/a144ef98-03f1-11e6-89a5-5ee16cfa6747.PNG)
+![生成二维码](https://cloud.githubusercontent.com/assets/169704/14580015/28fe8214-03f2-11e6-8d6d-bee6a43f40bf.png)
 
 控制面板相关功能：
 
