@@ -60,7 +60,7 @@ RunZ 是用 AHK 所写，包含 AHK 解释器也只有 1.4M，核心代码只有
 
 ![帮助界面](https://cloud.githubusercontent.com/assets/169704/14578896/e05c374a-03c9-11e6-937b-b0f967e33f2d.png)
 
-不支持鼠标右键操作，所有操作都使用按键。也没有配置界面，可以按`F2`直接修改配置文件，其中用详细的注释，配置示例：
+不支持鼠标右键操作，所有操作都使用按键。也没有配置界面，可以按`F2`直接修改配置文件，其中有详细的注释，配置示例：
 
 ```
 ﻿[Config]
@@ -158,7 +158,54 @@ HideTitle=1
 
 ## 搜索功能强大
 
-RunZ 使用 tcmatch.dll 来搜索，支持拼音首字母搜索、模糊匹配，正则表达式等功能。如果使用 TotalCommander 的话，一般都会安装，在配置文件指定路径即可。也可以单独去 [官方网站](http://totalcmd.net/plugring/Google_like_QS.html) 下载，解压后将 tcmatch.dll 的路径填入 RunZ 配置文件对应部分即可。可以通过修改 tcmatch.ini，或用 tcmatch.exe 修改，来定制搜索功能。如果不使用 tcmatch.dll，RunZ 也能使用，但会使用功能孱弱的 InStr() 匹配。
+RunZ 使用 [tcmatch.dll](http://totalcmd.net/plugring/Google_like_QS.html) 来搜索，支持拼音首字母搜索、模糊匹配、正则表达式等功能。发布包自带 tcmatch.dll，使用 TotalCommander 的用户也可以在配置里将 tcmatch.dll 路径路径指向 TotalCommander 所在目录，以便共用 tcmatch.ini。
+
+很多人使用 tcmatch.dll 的原因是拼音搜索，但 tcmatch.dll 的功能不仅与此，这里简单普及一下，来看 tcmatch.ini，常用选项已添加注释：
+
+```
+[general]
+simple_search_activate_char=
+; 简单搜索前导符号
+regex_search_activate_char=?
+; 正则搜索前导符号
+leven_search_activate_char=<
+srch_activate_char=*
+preset_activate_char=>
+; 加载搜索模版前导符号
+simple_search_match_beginning_activate_char=^
+and_separator_char=" "
+; 与关系符号
+or_separator_char=|
+; 或关系符号
+wdx_separator_char=/
+negate_char=!
+case_sensitive=0
+; 大小写敏感
+allow_empty_result=0
+filter_files_and_folders=3
+match_beginning=0
+; 从第几个字符开始匹配
+use_pinyin=1
+; 使用中文
+use_korean=0
+; 使用韩文
+[gui]
+override_search=1
+invert_result=0
+one_line_gui=1
+show_presets=0
+[presets]
+e=.exe|.bat|.com|.scr|.lnk
+; 搜索模版，输入>e即可搜索这些文件
+[replace]
+chars1=》|>
+; 搜索前先替换字符，可用于中文输入法没切换的情况
+chars2=？|?
+```
+
+tcmatch.dll 的功能，比现有的多少快速启动工具的搜索功能都要强大和灵活。
+
+## test
 
 此外 RunZ 支持自动根据运行频率调整显示顺序，也可以通过快捷键手动调整。也支持记录历史命令。
 
