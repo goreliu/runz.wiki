@@ -36,19 +36,19 @@
 
 RunZ 自然可以满足。
 
-RunZ 是用 AHK 所写，包含 AHK 解释器也只有 1.4M，核心代码只有千余行。运行后占用内存不足 10M，而且可以常驻或非需常驻运行，随启随用，用毕退出，毫无延迟。
+RunZ 是用 AHK 所写，包含 AHK 解释器也只有 1.4M，核心代码只有千余行。运行后占用内存不足 10M，而且可以常驻或非常驻运行，随启随用，用毕退出，毫无延迟。
 
-因为 RunZ 自身是 AHK 所写，扩展自然也用 AHK，AHK 语言有一些特点，虽然功能上远没有 C++、Python、C# 之流强大，性能上也不出色，但却有着其他语言都没有的优点：
+因为 RunZ 自身是 AHK 所写，扩展自然也用 AHK。AHK 虽然功能上远没有 C++、Python、C# 之流强大，性能上也不出色，但有着其他语言都没有的优点：
 
 1. 开发环境简单。只需要一个不足 1M 的解释器和一个顺手的编辑器，就可以开发了。
 2. API 丰富。AHK 提供了很多桌面软件需要用到的 API，而且调用 Windows API 非常方便，这是 Python、Ruby、JavaScript、Perl、Virtual Basic Script 等脚本语言所无法比拟的。
-3. AHK 对热键有专门支持，写起来非常容易，而这在其他语言基本上都要费劲周折。
+3. AHK 对热键绑定有专门支持，写起来非常容易，而这在其他语言基本上都要费费尽周折。
 
 在功能上，RunZ 也有一些与众不同的特点：
 
 ### 界面简单
 
-和很多酷炫的快速启动工具相比，RunZ 的界面简单到有点寒酸，只有三个文本框，第一个一个用来输入，第二个用来展示功能列表，第三个用来展示当前功能详情。
+和很多酷炫的快速启动工具相比，RunZ 的界面简单到有点寒酸，只有三个文本框，第一个用来输入，第二个用来展示功能列表，第三个用来展示当前功能详情。
 
 ![主界面1](https://cloud.githubusercontent.com/assets/169704/14578886/726f15cc-03c9-11e6-8e1d-33fdf2b039eb.png)
 
@@ -56,7 +56,7 @@ RunZ 是用 AHK 所写，包含 AHK 解释器也只有 1.4M，核心代码只有
 
 ![主界面2](https://cloud.githubusercontent.com/assets/169704/14578889/8c8782c8-03c9-11e6-8161-11a5b8e4f198.png)
 
-操作起来也很简单，回车 执行当前命令，上下方向键或`Ctrl + j`和`Ctrl + k`可以移动当前对应命令，`Alt + 序号`可以直接执行对应命令。
+操作起来也很简单，回车 执行当前命令，上下方向键或`Ctrl + j`和`Ctrl + k`可以移动当前对应的命令，`Alt + 序号`可以直接执行对应命令。
 
 按`F1`可显示更多帮助，按`Shift + F1`可以打开置顶的帮助提示。
 
@@ -162,7 +162,7 @@ HideTitle=1
 
 RunZ 使用 [tcmatch.dll](http://totalcmd.net/plugring/Google_like_QS.html) 来搜索，支持拼音首字母搜索、模糊匹配、正则表达式等功能。发布包自带 tcmatch.dll，使用 TotalCommander 的用户也可以在配置里将 tcmatch.dll 路径指向 TotalCommander 所在目录，以便共用 tcmatch.ini。
 
-很多人使用 tcmatch.dll 的原因是拼音搜索，但 tcmatch.dll 的功能不仅与此，这里简单普及一下，来看 tcmatch.ini，常用选项已添加注释：
+很多人使用 tcmatch.dll 的原因是拼音搜索，但 tcmatch.dll 的功能不仅于此，这里简单普及一下，来看 tcmatch.ini，我添加了部分常用选项的注释：
 
 ```
 [general]
@@ -176,9 +176,9 @@ preset_activate_char=>
 ; 加载搜索模版前导符号
 simple_search_match_beginning_activate_char=^
 and_separator_char=" "
-; 与关系符号
+; 与 关系符号
 or_separator_char=|
-; 或关系符号
+; 或 关系符号
 wdx_separator_char=/
 negate_char=!
 case_sensitive=0
@@ -198,14 +198,14 @@ one_line_gui=1
 show_presets=0
 [presets]
 e=.exe|.bat|.com|.scr|.lnk
-; 搜索模版，输入>e即可搜索这些文件
+; 搜索模版，输入 >e 即可搜索对应字符串
 [replace]
 chars1=》|>
 ; 搜索前先替换字符，可用于中文输入法没切换的情况
 chars2=？|?
 ```
 
-更多功能等待大家探索，另外 tcmatch.dll 自带 tcmatch.exe，可用于在图形界面修改 tcmatch.ini，因为体积所限没有集成在内，需要的用户可自行去 [官网](http://totalcmd.net/plugring/Google_like_QS.html) 下载。tcmatch.dll 的搜索功能，比几乎所有现有快速启动工具的搜索功要强大和灵活。
+更多功能等待大家探索，另外 tcmatch.dll 自带 tcmatch.exe，可用于在图形界面修改 tcmatch.ini，因为体积所限我没有将其集成在内，需要的用户可自行去 [官网](http://totalcmd.net/plugring/Google_like_QS.html) 下载。tcmatch.dll 的搜索功能，比几乎所有现有快速启动工具的搜索功要强大和灵活。
 
 ## 排序功能灵活方便
 
@@ -295,6 +295,10 @@ return
 ```
 
 可以使用 AHK 强大的 API 完成各种自己想要的功能。
+
+## 关于名字
+
+前三个字母 Run 自然无需解释，最后一个 Z，是字母表最后一个字母。RunZ 的含义就是一步运行到位，不需要去各种地方找软件来运行。
 
 ## 接受新需求
 
