@@ -300,4 +300,4 @@ return
 
 可以查看 [更新历史](https://github.com/goreliu/runz/wiki/HISTORY) 中是否有你感兴趣的功能。
 
-如果你有新需求，可以直接和我反馈，在 [Issues](https://github.com/goreliu/runz/issues) 页面添加，我会及时回复。
+如果有新需求，或者发现 bug，可以直接和我反馈，在 [Issues](https://github.com/goreliu/runz/issues) 页面添加，我会及时回复。
