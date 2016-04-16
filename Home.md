@@ -162,7 +162,7 @@ HideTitle=1
 
 RunZ 使用 [tcmatch.dll](http://totalcmd.net/plugring/Google_like_QS.html) 来搜索，支持拼音首字母搜索、模糊匹配、正则表达式等功能。发布包自带 tcmatch.dll，使用 TotalCommander 的用户也可以在配置里将 tcmatch.dll 路径指向 TotalCommander 所在目录，以便共用 tcmatch.ini。
 
-很多人使用 tcmatch.dll 的原因是拼音搜索，但 tcmatch.dll 的功能不仅与此，这里简单普及一下，来看 tcmatch.ini，我添加了部分常用选项的注释：
+很多人使用 tcmatch.dll 的原因是拼音搜索，但 tcmatch.dll 的功能不仅于此，这里简单普及一下，来看 tcmatch.ini，我添加了部分常用选项的注释：
 
 ```
 [general]
