@@ -67,7 +67,7 @@ RunZ 是用 AHK 所写，包含 AHK 解释器也只有 1.4M，核心代码只有
 ```
 ﻿[Config]
 RunIfOnlyOne=0
-; 如果结果中只有一个则直接运行，注意避免搜到关机、重启等操作
+; 如果结果中只有一个则直接运行
 SearchFileDir=A_ProgramsCommon | A_StartMenu
 ; 搜索的目录，可以使用 全路径 或 ahk 以 A_ 开头的变量，必须以 " | " 分隔
 SearchFileType=*.lnk | *.exe
