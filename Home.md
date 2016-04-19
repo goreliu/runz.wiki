@@ -41,7 +41,7 @@ RunZ 是用 AHK 所写，包含 AHK 解释器也只有 1.4M，核心代码只有
 因为 RunZ 自身是 AHK 所写，扩展自然也用 AHK。AHK 虽然功能上远没有 C++、Python、C# 之流强大，性能上也不出色，但有着其他语言都没有的优点：
 
 1. 开发环境简单。只需要一个不足 1M 的解释器和一个顺手的编辑器，就可以开发了。
-2. API 丰富。AHK 提供了很多桌面软件需要用到的 API，而且调用 Windows API 非常方便，这是 Python、Ruby、JavaScript、Perl、Virtual Basic Script 等脚本语言所无法比拟的。
+2. API 丰富。AHK 提供了很多桌面软件需要用到的 API，而且调用 Windows API 非常方便，这是 Python、Ruby、JavaScript、Perl、Visual Basic Script 等脚本语言所无法比拟的。
 3. AHK 对热键绑定有专门支持，写起来非常容易，而这在其他语言基本上都要费费尽周折。
 
 在功能上，RunZ 也有一些与众不同的特点：
