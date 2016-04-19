@@ -203,7 +203,7 @@ chars1=》|>
 chars2=？|?
 ```
 
-更多功能等待大家探索，另外 tcmatch.dll 自带 tcmatch.exe，可用于在图形界面修改 tcmatch.ini，因为体积所限我没有将其集成在内，需要的用户可自行去 [官网](http://totalcmd.net/plugring/Google_like_QS.html) 下载。tcmatch.dll 的搜索功能，比几乎所有现有快速启动工具的搜索功要强大和灵活。
+更多功能等待大家探索，另外 tcmatch.dll 自带 tcmatch.exe，可用于在图形界面修改 tcmatch.ini，因为体积所限我没有将其集成在内，需要的用户可自行去 [官网](http://totalcmd.net/plugring/Google_like_QS.html) 下载。tcmatch.dll 的搜索功能，比几乎所有现有快速启动工具的搜索功能要更加强大和灵活。
 
 ## 排序功能灵活方便
 
