@@ -190,9 +190,9 @@ filter_files_and_folders=3
 match_beginning=0
 ; 首字符匹配开关
 use_pinyin=1
-; 使用中文
+; 启用中文拼音首字母匹配
 use_korean=0
-; 使用韩文
+; 启用韩文
 [gui]
 override_search=1
 invert_result=0
