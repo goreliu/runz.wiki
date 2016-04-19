@@ -1,5 +1,3 @@
-## 快速启动工具 RunZ 介绍
-
 我们知道现有的知名快速启动工具有：
 
 * [Launchy](http://launchy.net/)
