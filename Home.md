@@ -188,7 +188,7 @@ case_sensitive=0
 allow_empty_result=0
 filter_files_and_folders=3
 match_beginning=0
-; 从第几个字符开始匹配
+; 首字符匹配开关
 use_pinyin=1
 ; 使用中文
 use_korean=0
