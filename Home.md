@@ -11,7 +11,7 @@ RunZ 是类似 ALTRun 的快速启动工具。
 
 ## 截图
 
-[主界面](https://raw.githubusercontent.com/wiki/goreliu/runz/Images/main.png)
+![主界面](https://raw.githubusercontent.com/wiki/goreliu/runz/Images/main.png)
 
 ## 更多有关 RunZ 的介绍
 
