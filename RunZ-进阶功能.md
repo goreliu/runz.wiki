@@ -20,7 +20,7 @@ TODO
 
 ## 二重搜索功能
 
-顾名思义，二重搜索是指对上次运行完的命令结果再进行一次搜索过滤，并实时根据输入内容展示出来。
+顾名思义，二重搜索是指对上次运行完的命令结果再进行一次搜索过滤，根据输入将结果实时展示出来。
 
 典型的场景是这样的，我需要在当前系统运行的所有进程中，搜索特定的进程。首先，我需要先在所有命令中搜到列出进程列表的 ProcessList 功能（可以简单输入 jc 或者 jclb）。此为第一重搜索。
 
@@ -42,7 +42,8 @@ ProcessList:
     Sort, result
 
 	; Arg 为输入参数，如输入 jc hot 回车，Arg 为 hot
-	; AlignText 函数用来对结果分列格式化，符合 x | xxxx | 内容1 | 内容2 的每行都可以被格式化成统一宽度
+	; AlignText 函数用来对结果分列格式化
+    ; 符合 x | xxxx | 内容1 | 内容2 的每行都可以被格式化成统一宽度
 	; FilterResult 函数则是用 tcmatch.dll 对文本进行搜索，保留匹配到的内容
 	; DisplayResult 函数用来展示内容
     DisplayResult(FilterResult(AlignText(result), Arg))
