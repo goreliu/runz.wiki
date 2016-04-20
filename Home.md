@@ -9,6 +9,10 @@ RunZ 是类似 ALTRun 的快速启动工具。
 3. 可配置性强，配置文件有数十个配置项，可根据自己的需求随意定制，另外支持皮肤。
 4. 可扩展性强，可以方便地用 AHK 脚本扩展功能。
 
+## 截图
+
+[主界面](https://raw.githubusercontent.com/wiki/goreliu/runz/Images/main.png)
+
 ## 更多有关 RunZ 的介绍
 
 [我为什么写 RunZ](https://github.com/goreliu/runz/wiki/我为什么要写-RunZ)
