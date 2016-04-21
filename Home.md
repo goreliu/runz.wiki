@@ -25,10 +25,6 @@ RunZ 是类似 ALTRun 的快速启动工具。
 
 前三个字母 Run 自然无需解释，最后一个 Z，是字母表最后一个字母。RunZ 的含义就是一步运行到位，不需要去各种地方找软件来运行。
 
-## 我的其他软件
-
-[VimDesktop 让所有 Windows 桌面程序拥有 Vim 操作风格的辅助工具](https://github.com/goreliu/vimdesktop)
-
 ## 反馈和交流
 
 可以查看 [更新历史](https://github.com/goreliu/runz/wiki/HISTORY) 中是否有你感兴趣的功能。
