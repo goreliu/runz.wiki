@@ -19,7 +19,7 @@ RunZ 1.0.8 (2016-04-22)
 - 添加 KillProcess 杀死进程命令。
 - 添加 SendToClip 发送到剪切板命令。
 - 添加 ListWindow 列出窗口命令。
-- 添加 Activate 激活窗口命令。
+- 添加 ActivateWindow 激活窗口命令。
 - 添加 SetCommandFilter() 函数，用来设置如何搜索下一个命令。
 - 添加全局菜单支持。
 - 支持插件，添加 InsallPlugin ListPlugin RemovePlugin 命令用于安装、列出、卸载插件。
