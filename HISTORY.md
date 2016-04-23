@@ -4,6 +4,8 @@ RunZ 1.0.10 (2016-04-??)
 --------
 - Core 插件新增 ListAllService 命令，用于列出所有服务。
 - Core 插件新增 ListRunningService 命令，用于列出所有在运行的服务。
+- Core 插件新增 ShowService 命令，用于显示服务详情。
+- Core 插件新增 ShowProcess 命令，用于显示进程详情。
 
 RunZ 1.0.9 (2016-04-23)
 =============================
