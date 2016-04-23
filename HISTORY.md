@@ -7,6 +7,8 @@ RunZ 1.0.9 (2016-04-??)
 - Core 插件 InstallPlugin 安装插件命令，支持接 http 地址，直接从网络安装插件。
 - Core 插件 ListPlugin 列出插件命令，显示插件描述信息。
 - 将 Core 插件中部分非核心功能拆出，放入 Misc 插件。
+- 管道支持处理非格式化的输出。
+- Core 插件 CountNumber 命令支持统计行数。
 
 缺陷修复
 --------
