@@ -16,9 +16,9 @@ RunZ 是类似 ALTRun 的专业快速启动工具。
 
 ## 更多有关 RunZ 的介绍
 
-[我为什么写 RunZ](https://github.com/goreliu/runz/wiki/我为什么要写-RunZ)
+[我为什么写 RunZ](https://github.com/goreliu/runz/wiki/介绍-我为什么要写-RunZ)
 
-[RunZ 进阶功能](https://github.com/goreliu/runz/wiki/RunZ-进阶功能)
+[RunZ 进阶功能](https://github.com/goreliu/runz/wiki/介绍-RunZ-进阶功能)
 
 [RunZ - 键盘党利器！用 AutoHotKey 编写的高效快速启动工具 (免费/快速/支持扩展)](http://www.iplaysoft.com/runz.html)
 
