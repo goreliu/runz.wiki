@@ -36,6 +36,6 @@ RunZ 是类似 ALTRun 的专业快速启动工具。
 
 如果对 AHK 语言知识和技巧，以及用 AHK 写的脚本和工具感兴趣，也可以关注 ahk_home 微信公众号：
 
-![ahk_home](Images/ahk_home_qr.jpg)
+![ahk_home](https://raw.githubusercontent.com/wiki/goreliu/runz/Images/ahk_home_qr.jpg)
 
 如果有其他问题，也可以在 QQ 和我（137460086）联系。
