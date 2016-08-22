@@ -32,6 +32,4 @@ RunZ 是类似 ALTRun 的专业快速启动工具。
 
 可以查看 [更新历史](https://github.com/goreliu/runz/wiki/HISTORY) 中是否有你感兴趣的功能。
 
-如果有新需求，或者发现 bug，可以直接和我反馈，在 [Issues](https://github.com/goreliu/runz/issues) 页面添加，我会及时回复。
-
-如果对 AHK 语言知识和技巧，以及用 AHK 写的脚本和工具感兴趣，也可以关注 ahk_home 微信公众号，在微信直接搜索 ahk 即可。
+如果有新需求，或者发现 bug，可以直接和我反馈，在 [Issues](https://github.com/goreliu/runz/issues) 页面添加。
